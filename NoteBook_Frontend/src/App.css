@@ -1,0 +1,239 @@
+#root {
+  margin: 0 auto;
+  text-align: center;
+}
+
+body {
+  background-color: rgb(34, 33, 33) !important;
+
+}
+
+/* -------------------Home page css--------------------- */
+.homepage {
+  height: 100vh;
+  background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+
+}
+
+.bannerbox {
+  width: 100%;
+  height: 100%;
+
+}
+.buttonbox .white-text{
+  color: white !important;
+}
+.secbox {
+  height: 100%;
+}
+
+
+/* .Nav-section */
+.nav-container {
+  border-radius: 10px 30px 10px 30px;
+  background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.nav-link {
+  font-size: 18px;
+}
+
+.nav-link:hover {
+  color: #007bff;
+  /* Blue color on hover */
+}
+
+input {
+  border-radius: 8px;
+  padding: 10px;
+}
+
+button {
+  border-radius: 8px;
+  padding: 10px 15px;
+}
+
+button:hover {
+  background-color: #0056b3;
+  /* Darker blue */
+}
+
+@media (max-width: 767px) {
+  .logo {
+    font-size: 20px;
+    /* Smaller font for mobile */
+  }
+
+  .nav-link {
+    font-size: 16px;
+  }
+}
+
+.myNav {
+  width: 50%;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10%;
+  margin: auto;
+}
+
+/* mobile view header  */
+
+
+.right-mob {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+  position: absolute;
+  border-radius: 10px 30px 10px 30px;
+  top: 98px;
+  right: 14%;
+  width: 73%;
+  padding: 10px;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+}
+
+/* Ensure nav links are stacked */
+.right-mob .myNav {
+  display: flex;
+  flex-direction: column;
+  list-style: none;
+  padding: 0;
+  width: 100%;
+  text-align: center;
+}
+
+.right-mob .myNav .nav-item {
+  padding: 10px 0;
+}
+
+
+/* Ensure form is centered */
+.right-mob form {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+/* Make input full width */
+.right-mob input {
+  width: 80%;
+  max-width: 300px;
+}
+
+/* form page css  */
+
+.add-form {
+  width: 90%;
+  font-weight: bold;
+  max-width: 450px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+  transition: transform 0.3s ease;
+}
+
+.note-card:hover {
+  transform: translateY(-5px);
+}
+
+textarea {
+  resize: none;
+}
+
+/* Responsive Tweaks */
+@media (max-width: 576px) {
+  .note-card {
+    padding: 1.5rem;
+  }
+
+  h2 {
+    font-size: 1.4rem;
+  }
+}
+
+/* Note card css  */
+
+/* Card styling */
+.note-card-container {
+  width: 100%;
+  max-width: 400px;
+}
+
+.note-card {
+  background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+  color: #fff;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.note-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+/* Delete icon */
+.delete-icon {
+  color: #ff4c4c;
+  cursor: pointer;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.delete-icon:hover {
+  transform: scale(1.2);
+  color: #ff2e2e;
+}
+
+/* Buttons */
+.btn-outline-info,
+.btn-outline-warning {
+  border-radius: 20px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-outline-info:hover {
+  background-color: #0dcaf0;
+  color: #000;
+}
+
+.btn-outline-warning:hover {
+  background-color: #ffc107;
+  color: #000;
+}
+
+/* Responsive design */
+@media (max-width: 576px) {
+  .note-card {
+    padding: 1.5rem;
+  }
+
+  .btn {
+    font-size: 0.85rem;
+    padding: 0.4rem 1.2rem;
+  }
+}
+
+/* read note */
+.read-page {
+  width: 90%;
+  /* font-weight: bold;  */
+  /* max-width: 450px; */
+  border-radius: 20px;
+  background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+
+}
+
+/*------------ Login box css  ------------*/
+.login-box {
+  height: 100%;
+
+}
